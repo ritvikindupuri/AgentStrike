@@ -14,6 +14,9 @@
   <a href="https://x.ai/bot/9sYr4S1elzD7-sCKfr6RO"><img alt="Get the bot" src="https://img.shields.io/badge/Get%20the%20bot-x.ai-444"></a>
 </p>
 
+**Technical documentation:** [AgentStrike Technical Documentation (PDF)](docs/AgentStrike_Technical_Documentation.pdf).
+
+
 ## Overview
 
 AgentStrike is a Grok Bot that red teams AI apps, agents, tool use, MCP, and RAG from their GitHub repos. It scores findings against STRIDE, the OWASP Top 10 for LLM Applications 2025, and OWASP Agentic threats. This repo is the recipe: open the [Bot template link](https://x.ai/bot/9sYr4S1elzD7-sCKfr6RO), or create the bot by hand from [`template/agentstrike-template.json`](template/agentstrike-template.json).
@@ -102,6 +105,7 @@ Grok Bot shares a Bot template link, not a JSON import. The JSON file is the rec
 | `prompts/cloud-agent-redteam-prompt.md` | Read-only review and retest. |
 | `prompts/cloud-agent-fix-prompt.md` | Opens fix pull requests. Never merges. |
 | `templates/report-template.md` | Empty report. Findings in it are placeholders. |
+| `docs/AgentStrike_Technical_Documentation.pdf` | Technical documentation: components, phases, safety rules, report format and limits. |
 | `assets/icon.svg`, `assets/icon.png` | Red blob with two white eyes. |
 | `assets/architecture.svg`, `assets/architecture.png` | The figure above. |
 
